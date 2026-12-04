@@ -1,0 +1,14 @@
+{
+  "name": "bloco-limpo",
+  "version": "0.1.0",
+  "description": "An original falling-block puzzle game with a full-clear solver, exact odds over the remaining bag and a shortest-input trainer.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test \"test/**/*.test.ts\""
+  }
+}
